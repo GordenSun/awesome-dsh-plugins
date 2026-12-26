@@ -72,6 +72,7 @@ DeepSeek 文本模型本身不能看图。下面两个插件把「看」做成�
 - [dsh-visualize](https://github.com/Nagi-ovo/dsh-visualize) — 对话内生成式 UI：模型把交互式 HTML 卡片画进会话流，带沙箱渲染、流式预览和鲸鱼蓝主题跟随。
 - [dsh-genui](https://github.com/omdsh-dev/dsh-genui) — 用 `dsh-ui` fence 在回复里渲染布局、图表、表单、测验、Mermaid、3D 场景，用户操作再回传给模型。
 - [dsh-at-file](https://github.com/omdsh-dev/dsh-at-file) — Codex 风格的 `@file`：在输入框搜索工作区文件，把内容附到提示词上。
+- [dsh-mobile](https://github.com/saya-ch/dsh-mobile) — 手机安全接入电脑里的 DSH：开源插件 + Android App，局域网及 Tailscale Funnel、cpolar、cloudflared、自建 FRP、自有反代或 iroh 加密直连，共用桌面端会话与工作区，带设备配对、触屏界面和网页推送。
 - [dsh-annotation](https://github.com/omdsh-dev/dsh-annotation) — 选中文字 → 批注 → 回车随消息发送；回复按 Annotation 逐条对照，适合审稿和精确反馈。
 - [dsh-openpencil](https://github.com/ZSeven-W/dsh-openpencil) — 让 Agent 操作真实 OpenPencil 设计画布：预览、检查、编辑多页 `.op` 文档，而不是只吐一张效果图。
 - [dsh-web-review](https://github.com/CanglongCl/dsh-web-review) — 内置浏览器里点选页面元素、写修改意见、临时改颜色字号间距；确认后 Agent 按批注改工作区源码。
